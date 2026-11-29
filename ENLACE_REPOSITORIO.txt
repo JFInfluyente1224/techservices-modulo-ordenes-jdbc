@@ -7,7 +7,7 @@ Aprendiz: Juan Felipe Castañeda Cortes
 Programa: Análisis y Desarrollo de Software (ADSO) - SENA
 
 ENLACE DEL REPOSITORIO REMOTO (GITHUB):
-https://github.com/juanfelipecascor/techservices-modulo-ordenes-jdbc
+https://github.com/JFInfluyente1224/techservices-modulo-ordenes-jdbc
 
 ESTRUCTURA DE RAMAS Y COMMITS APLICADA EN GIT:
 - Rama principal: main (versión estable de producción)
